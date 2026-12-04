@@ -47,46 +47,28 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 722 · **Forks**: 93 · **Open issues**: 288 · **Contributors**: 23
+- **Stars**: 722 · **Forks**: 94 · **Open issues**: 288 · **Contributors**: 23
 
 ## Totals (cumulative)
 
-- **Releases**: 13 · **Merged PRs**: 53 · **Open PRs**: 12 · **Closed issues**: 208 · **Open issues**: 80 · **Commits**: 957
+- **Releases**: 13 · **Merged PRs**: 53 · **Open PRs**: 13 · **Closed issues**: 208 · **Open issues**: 80 · **Commits**: 957
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last60d | 2026-10-03 | 0 | 0 | 3 | 0 | 1 | 0 |
-| 90d | 2026-09-03 | 0 | 0 | 3 | 0 | 1 | 0 |
-| last180d | 2026-06-05 | 0 | 0 | 3 | 0 | 1 | 0 |
-| 360d | 2025-12-07 | 0 | 4 | 10 | 1 | 8 | 5 |
-| last720d | 2024-12-12 | 1 | 4 | 10 | 4 | 14 | 6 |
+| 30d | 2026-11-04 | 0 | 0 | 4 | 0 | 0 | 0 |
+| last60d | 2026-10-05 | 0 | 0 | 4 | 0 | 1 | 0 |
+| 90d | 2026-09-05 | 0 | 0 | 4 | 0 | 1 | 0 |
+| last180d | 2026-06-07 | 0 | 0 | 4 | 0 | 1 | 0 |
+| 360d | 2025-12-09 | 0 | 4 | 11 | 1 | 8 | 5 |
+| last720d | 2024-12-14 | 1 | 4 | 11 | 4 | 14 | 6 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [duc-1.4.6.tar.gz](https://github.com/zevv/duc/releases/download/1.4.6/duc-1.4.6.tar.gz) | 362.5 KiB | `native/unknown` |
-
-## Distribution status
-
-Reported by **69** distros on [repology.org](https://repology.org/project/duc). **26** are ✅ on the latest upstream release, **35** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.4.6` | ✅ latest |
-| Debian 14 | `1.4.6` | ✅ latest |
-| Debian 13 | `1.4.5` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.4.6` | ✅ latest |
-| Ubuntu 24.04 LTS | `1.4.5` | ⚠️ outdated |
-| Homebrew | `1.4.6` | ✅ latest |
-| Fedora rawhide | `1.4.6` | ✅ latest |
-| Nix unstable | `1.4.6` | ✅ latest |
-| Void | `1.4.5` | ⚠️ outdated |
-| Alpine edge | `1.4.5` | ⚠️ outdated |
-| openSUSE Tumbleweed | `1.4.6` | ✅ latest |
 
 ## Improve this data
 
@@ -97,4 +79,4 @@ Install metadata for duc lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T21:28:20Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:27:37Z._
