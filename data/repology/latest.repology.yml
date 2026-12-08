@@ -1,24 +1,13 @@
-- repo: nix_stable_25_11
-  srcname: duc
-  visiblename: duc
-  version: 1.4.6
-  origversion: null
-  status: newest
-  summary: Collection of tools for inspecting and visualizing disk usage
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - GPL-2.0-only
-- repo: ubuntu_18_04
-  subrepo: bionic/universe
+- repo: ubuntu_26_04
+  subrepo: resolute/universe
   srcname: duc
   binnames:
     - duc-nox
     - duc
   visiblename: duc
-  version: 1.4.3
-  origversion: 1.4.3-3
-  status: outdated
+  version: 1.4.6
+  origversion: 1.4.6-1
+  status: newest
   maintainers:
     - jmtd@debian.org
   categories:
@@ -145,20 +134,6 @@
     - jmtd@debian.org
   categories:
     - misc
-- repo: ubuntu_20_04
-  subrepo: focal/universe
-  srcname: duc
-  binnames:
-    - duc-nox
-    - duc
-  visiblename: duc
-  version: 1.4.3
-  origversion: 1.4.3-6
-  status: outdated
-  maintainers:
-    - jmtd@debian.org
-  categories:
-    - universe/misc
 - repo: debian_unstable
   subrepo: sid/main
   srcname: duc
@@ -299,20 +274,6 @@
   categories:
     - Unspecified
 - repo: fedora_42
-  subrepo: updates
-  srcname: duc
-  binnames:
-    - duc
-  visiblename: duc
-  version: 1.4.6
-  origversion: 1.4.6-1.fc42
-  status: newest
-  summary: Disk usage tools
-  licenses:
-    - LGPL-3.0-or-later AND MIT-Khronos-old
-  categories:
-    - Unspecified
-- repo: fedora_42
   subrepo: release
   srcname: duc
   binnames:
@@ -321,6 +282,20 @@
   version: 1.4.5
   origversion: 1.4.5-7.fc42
   status: legacy
+  summary: Disk usage tools
+  licenses:
+    - LGPL-3.0-or-later AND MIT-Khronos-old
+  categories:
+    - Unspecified
+- repo: fedora_42
+  subrepo: updates
+  srcname: duc
+  binnames:
+    - duc
+  visiblename: duc
+  version: 1.4.6
+  origversion: 1.4.6-1.fc42
+  status: newest
   summary: Disk usage tools
   licenses:
     - LGPL-3.0-or-later AND MIT-Khronos-old
@@ -543,7 +518,29 @@
     - fallback-mnt-nix@repology
   licenses:
     - GPL-2.0-only
+- repo: nix_stable_25_11
+  srcname: duc
+  visiblename: duc
+  version: 1.4.6
+  origversion: null
+  status: newest
+  summary: Collection of tools for inspecting and visualizing disk usage
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - GPL-2.0-only
 - repo: nix_stable_26_05
+  srcname: duc
+  visiblename: duc
+  version: 1.4.6
+  origversion: null
+  status: newest
+  summary: Collection of tools for inspecting and visualizing disk usage
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - GPL-2.0-only
+- repo: nix_stable_26_11
   srcname: duc
   visiblename: duc
   version: 1.4.6
@@ -578,24 +575,24 @@
   categories:
     - System/Filesystems
 - repo: opensuse_leap_15_6
-  subrepo: updates/backports
-  srcname: duc
-  visiblename: duc
-  version: 1.4.6
-  origversion: 1.4.6-bp156.3.3.1
-  status: newest
-  summary: Collection of tools for inspecting and visualizing disk usage
-  licenses:
-    - LGPL-3.0-only
-  categories:
-    - System/Filesystems
-- repo: opensuse_leap_15_6
   subrepo: main/oss
   srcname: duc
   visiblename: duc
   version: 1.4.5
   origversion: 1.4.5-bp156.2.6
   status: legacy
+  summary: Collection of tools for inspecting and visualizing disk usage
+  licenses:
+    - LGPL-3.0-only
+  categories:
+    - System/Filesystems
+- repo: opensuse_leap_15_6
+  subrepo: updates/backports
+  srcname: duc
+  visiblename: duc
+  version: 1.4.6
+  origversion: 1.4.6-bp156.3.3.1
+  status: newest
   summary: Collection of tools for inspecting and visualizing disk usage
   licenses:
     - LGPL-3.0-only
@@ -632,7 +629,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: duc
   binnames:
     - duc-nox
@@ -646,7 +643,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: duc
   binnames:
     - duc-nox
@@ -781,6 +778,34 @@
     - hpfn@ig.com.br
   categories:
     - universe/misc
+- repo: ubuntu_18_04
+  subrepo: bionic/universe
+  srcname: duc
+  binnames:
+    - duc-nox
+    - duc
+  visiblename: duc
+  version: 1.4.3
+  origversion: 1.4.3-3
+  status: outdated
+  maintainers:
+    - jmtd@debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_20_04
+  subrepo: focal/universe
+  srcname: duc
+  binnames:
+    - duc-nox
+    - duc
+  visiblename: duc
+  version: 1.4.3
+  origversion: 1.4.3-6
+  status: outdated
+  maintainers:
+    - jmtd@debian.org
+  categories:
+    - universe/misc
 - repo: ubuntu_22_04
   subrepo: jammy/universe
   srcname: duc
@@ -835,20 +860,6 @@
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - universe/misc
-- repo: ubuntu_26_04
-  subrepo: resolute/universe
-  srcname: duc
-  binnames:
-    - duc-nox
-    - duc
-  visiblename: duc
-  version: 1.4.6
-  origversion: 1.4.6-1
-  status: newest
-  maintainers:
-    - jmtd@debian.org
   categories:
     - universe/misc
 - repo: ubuntu_26_10
