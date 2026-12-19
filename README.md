@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 723 · **Forks**: 93 · **Open issues**: 288 · **Contributors**: 23
+- **Stars**: 725 · **Forks**: 93 · **Open issues**: 288 · **Contributors**: 23
 
 ## Totals (cumulative)
 
@@ -57,36 +57,18 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-19 | 0 | 0 | 4 | 0 | 0 | 0 |
-| 90d | 2026-09-19 | 0 | 0 | 4 | 0 | 1 | 0 |
-| last180d | 2026-06-21 | 0 | 0 | 4 | 0 | 1 | 0 |
-| 360d | 2025-12-23 | 0 | 4 | 11 | 1 | 5 | 5 |
-| last720d | 2024-12-28 | 1 | 4 | 11 | 4 | 13 | 6 |
+| 30d | 2026-11-19 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-20 | 0 | 0 | 4 | 0 | 0 | 0 |
+| 90d | 2026-09-20 | 0 | 0 | 4 | 0 | 1 | 0 |
+| last180d | 2026-06-22 | 0 | 0 | 4 | 0 | 1 | 0 |
+| 360d | 2025-12-24 | 0 | 4 | 11 | 1 | 5 | 5 |
+| last720d | 2024-12-29 | 1 | 4 | 11 | 4 | 13 | 6 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [duc-1.4.6.tar.gz](https://github.com/zevv/duc/releases/download/1.4.6/duc-1.4.6.tar.gz) | 362.5 KiB | `native/unknown` |
-
-## Distribution status
-
-Reported by **70** distros on [repology.org](https://repology.org/project/duc). **27** are ✅ on the latest upstream release, **35** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.4.6` | ✅ latest |
-| Debian 14 | `1.4.6` | ✅ latest |
-| Debian 13 | `1.4.5` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.4.6` | ✅ latest |
-| Ubuntu 24.04 LTS | `1.4.5` | ⚠️ outdated |
-| Homebrew | `1.4.6` | ✅ latest |
-| Fedora rawhide | `1.4.6` | ✅ latest |
-| Nix unstable | `1.4.6` | ✅ latest |
-| Void | `1.4.5` | ⚠️ outdated |
-| Alpine edge | `1.4.5` | ⚠️ outdated |
-| openSUSE Tumbleweed | `1.4.6` | ✅ latest |
 
 ## Improve this data
 
@@ -97,4 +79,4 @@ Install metadata for duc lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:16:46Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:01:33Z._
