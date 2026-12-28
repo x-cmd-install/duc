@@ -1,5 +1,75 @@
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: duc
+  binnames:
+    - duc-nox
+    - duc
+  visiblename: duc
+  version: 1.4.4
+  origversion: 1.4.4-1
+  status: outdated
+  maintainers:
+    - jmtd@debian.org
+  categories:
+    - misc
+- repo: raspbian_stable
+  subrepo: main
+  srcname: duc
+  binnames:
+    - duc-nox
+    - duc
+  visiblename: duc
+  version: 1.4.5
+  origversion: 1.4.5-1
+  status: outdated
+  maintainers:
+    - jmtd@debian.org
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: duc
+  binnames:
+    - duc-nox
+    - duc
+  visiblename: duc
+  version: 1.4.6
+  origversion: 1.4.6-1
+  status: newest
+  maintainers:
+    - jmtd@debian.org
+  categories:
+    - misc
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: duc
+  binnames:
+    - duc
+    - duc-nox
+  visiblename: duc
+  version: 1.4.4
+  origversion: 1.4.4-1
+  status: outdated
+  maintainers:
+    - jmtd@debian.org
+  categories:
+    - utils
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: duc
+  binnames:
+    - duc
+    - duc-nox
+  visiblename: duc
+  version: 1.4.5
+  origversion: 1.4.5-1
+  status: outdated
+  maintainers:
+    - jmtd@debian.org
+  categories:
+    - utils
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: duc
   binnames:
     - duc-nox
@@ -13,7 +83,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: duc
   binnames:
     - duc-nox
@@ -642,76 +712,6 @@
     - jmtd@debian.org
   categories:
     - misc
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: duc
-  binnames:
-    - duc
-    - duc-nox
-  visiblename: duc
-  version: 1.4.4
-  origversion: 1.4.4-1
-  status: outdated
-  maintainers:
-    - jmtd@debian.org
-  categories:
-    - utils
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: duc
-  binnames:
-    - duc
-    - duc-nox
-  visiblename: duc
-  version: 1.4.5
-  origversion: 1.4.5-1
-  status: outdated
-  maintainers:
-    - jmtd@debian.org
-  categories:
-    - utils
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: duc
-  binnames:
-    - duc-nox
-    - duc
-  visiblename: duc
-  version: 1.4.4
-  origversion: 1.4.4-1
-  status: outdated
-  maintainers:
-    - jmtd@debian.org
-  categories:
-    - misc
-- repo: raspbian_stable
-  subrepo: main
-  srcname: duc
-  binnames:
-    - duc-nox
-    - duc
-  visiblename: duc
-  version: 1.4.5
-  origversion: 1.4.5-1
-  status: outdated
-  maintainers:
-    - jmtd@debian.org
-  categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: duc
-  binnames:
-    - duc-nox
-    - duc
-  visiblename: duc
-  version: 1.4.6
-  origversion: 1.4.6-1
-  status: newest
-  maintainers:
-    - jmtd@debian.org
-  categories:
-    - misc
 - repo: slitaz_i486
   srcname: duc
   binname: duc
@@ -730,9 +730,9 @@
   srcname: duc
   binname: duc
   visiblename: duc
-  version: 1.4.4
+  version: 1.4.6
   origversion: null
-  status: outdated
+  status: newest
   summary: Tools for inspecting and visualizing disk usage
   maintainers:
     - pascal.bellard@slitaz.org
@@ -890,6 +890,30 @@
     - jmtd@debian.org
   categories:
     - universe/misc
+- repo: vaur
+  srcname: duc
+  binname: duc
+  visiblename: duc
+  version: 1.4.6
+  origversion: 1.4.6-2
+  status: newest
+  summary: A library and suite of tools for inspecting disk usage
+  maintainers:
+    - airv_zxf@aur
+  licenses:
+    - LGPL-3.0-only
+- repo: vaur
+  srcname: duc-git
+  binname: duc-git
+  visiblename: duc-git
+  version: r951.a58fa4e
+  origversion: 1:r951.a58fa4e-5
+  status: rolling
+  summary: Collection of tools for inspecting and visualizing disk usage (git version)
+  maintainers:
+    - airv_zxf@aur
+  licenses:
+    - LGPL-3.0-only
 - repo: void_x86_64
   subrepo: x86_64
   srcname: duc
@@ -903,12 +927,3 @@
     - mobinmob@disroot.org
   licenses:
     - LGPL-3.0-only
-- repo: wikidata
-  srcname: Q28974813
-  visiblename: duc
-  version: 1.4.6
-  origversion: null
-  status: newest
-  summary: free software
-  licenses:
-    - GNU Lesser General Public License
